@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+
+        <link
+            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" href="img/icon.png" />
+
+        <script src="js/items_home.js" defer></script>
+        <script src="js/main.js" defer></script>
+        <script src="js/swiper.js" defer></script>
+    </head>
+    <body>
+        <div class="cart">
+            <div class="top_cart">
+                <h3>Cart Items: <span class="Count_item_cart">0</span></h3>
+                <span class="close_cart" onclick="openCloseCart()"
+                    ><i class="fa-regular fa-circle-xmark"></i
+                ></span>
+            </div>
+
+            <div class="items_in_cart" id="cart_items">
+                <!-- <div class="item_cart">
+                    <img src="img/product/10.png" alt="" />
+                    <div class="content">
+                        <h4>Lorem ipsum dolor sit amet elit.</h4>
+                        <p class="price_cart">$80</p>
+                        <div class="quantity_control">
+                            <button class="decrease_quantity">-</button>
+                            <span class="quantity">3</span>
+                            <button class="Increase_quantity">+</button>
+                        </div>
+                    </div>
+                    <button class="delete_item">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div> -->
+
+                <!-- <div class="item_cart">
+                    <img src="img/product/15.png" alt="" />
+                    <div class="content">
+                        <h4>Lorem ipsum dolor sit amet elit.</h4>
+                        <p class="price_cart">$80</p>
+                        <div class="quantity_control">
+                            <button class="decrease_quantity">-</button>
+                            <span class="quantity">3</span>
+                            <button class="Increase_quantity">+</button>
+                        </div>
+                    </div>
+                    <button class="delete_item">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div> -->
+            </div>
+
+            <div class="bottom_cart">
+
+                <div class="total">
+                    <p>subtotal</p>
+                    <p class="price_cart_total">$0</p>
+                </div>
+
+                <div class="button_cart btns">
+                    <a href="#" class="btn_cart">Checkout</a>
+                    <span class="btn_cart trans_bg" onclick="openCloseCart()">Shop More</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <header>
+            <div class="top_header">
+                <div class="container">
+                    <a href="#" class="logo"
+                        ><img src="img/logo.png" alt=""
+                    /></a>
+                    <form action="" class="search_box">
+                        <div class="select_box">
+                            <select id="category" name="category">
+                                <option value="All Categories">
+                                    All Categories
+                                </option>
+                                <option value="Electronics & Digita">
+                                    Electronics & Digita
+                                </option>
+                                <option value="Phones & Tablet">
+                                    Phones & Tablety
+                                </option>
+                                <option value="Fashion & Clothings">
+                                    Fashion & Clothings
+                                </option>
+                                <option value="Telivsion & Monitor">
+                                    Telivsion & Monitor
+                                </option>
+                                <option value="Jewelry & Watches">
+                                    Jewelry & Watches
+                                </option>
+                                <option value="Washing Machine">
+                                    Washing Machine
+                                </option>
+                                <option value="Toys & Hobbies">
+                                    Toys & Hobbies
+                                </option>
+                            </select>
+                        </div>
+
+                        <input
+                            type="text"
+                            name="search"
+                            id="search"
+                            placeholder="search for products"
+                            required
+                        />
+
+                        <button type="submit">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+
+                    <div class="header-icons">
+                        <div class="icon">
+                            <a href="#">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="count count_favourite">0</span>
+                            </a>
+                        </div>
+                        <div class="icon" onclick="openCloseCart()">
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span class="count count_item_header">0</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom_header">
+                <div class="container">
+                    <nav class="nav">
+
+                        <span class="open_menu" onclick="openCloseMenu()"><i class="fa-solid fa-bars"></i></span>
+                        <div class="category_nav">
+                            <div onclick="openCategList()" class="category_btn">
+                                <i class="fa-solid fa-bars"></i>
+                                <p>Browse Category</p>
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+
+                            <div class="category_nav_list">
+                                <a href="#">Top 10 offers</a>
+                                <a href="#">Electronics & digits</a>
+                                <a href="#">Phones & Tablet</a>
+                                <a href="#">Fashion & Clothings</a>
+                                <a href="#">Telivsion & monitor</a>
+                                <a href="#">Jewelry & Watches</a>
+                                <a href="#">Toys & Hobbies</a>
+                            </div>
+                        </div>
+
+                        <ul class="nav_links">
+                            <span class="close_menu" onclick="openCloseMenu()"><i class="fa-regular fa-circle-xmark"></i></span>
+
+                            <li class="active"><a href="#">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Accesories</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </nav>
+                    <div class="login_signup btns">
+                        <a href="#"
+                            >Login <i class="fa-solid fa-right-to-bracket"></i
+                        ></a>
+                        <a href="#"
+                            >Sign UP <i class="fa-solid fa-user-plus"></i
+                        ></a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="slider">
+            <div class="slider_container">
+                <div class="slide-swp swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <a href="#"
+                                ><img src="img/banner_home1.png" alt=""
+                            /></a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#"
+                                ><img src="img/banner_home2.png" alt=""
+                            /></a>
+                        </div>
+                        <!-- More slides... -->
+                    </div>
+
+                    <!-- Optional: Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+
+                <div class="banner2">
+                    <a href="#"><img src="img/banner_home3.png" alt="" /></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="banner3_container">
+            <div class="banner3">
+                <div class="prod">
+                    <a href="#" class="link_btn"></a>
+                    <div class="photo">
+                        <img src="img/banner3_1.png" alt="" />
+                    </div>
+                    <div class="banner3_content">
+                        <p class="p1">
+                            Break Disc <br />
+                            deals on this
+                        </p>
+                        <div class="sub-container">
+                            <h5>
+                                Up <br />
+                                To
+                            </h5>
+                            <span class="percent">70%</span>
+                        </div>
+                        <p class="p2">Shop Now</p>
+                    </div>
+                </div>
+                <div class="prod">
+                    <a href="#" class="link_btn"></a>
+                    <div class="photo">
+                        <img src="img/banner3_2.png" alt="" />
+                    </div>
+                    <div class="banner3_content">
+                        <p class="p1">
+                            Break Disc <br />
+                            deals on this
+                        </p>
+                        <div class="sub-container">
+                            <h5>
+                                Up <br />
+                                To
+                            </h5>
+                            <span class="percent">70%</span>
+                        </div>
+                        <p class="p2">Shop Now</p>
+                    </div>
+                </div>
+                <div class="prod">
+                    <a href="#" class="link_btn"></a>
+                    <div class="photo">
+                        <img src="img/banner3_3.png" alt="" />
+                    </div>
+                    <div class="banner3_content">
+                        <p class="p1">
+                            Break Disc <br />
+                            deals on this
+                        </p>
+                        <div class="sub-container">
+                            <h5>
+                                Up <br />
+                                To
+                            </h5>
+                            <span class="percent">70%</span>
+                        </div>
+                        <p class="p2">Shop Now</p>
+                    </div>
+                </div>
+                <div class="prod">
+                    <a href="#" class="link_btn"></a>
+                    <div class="photo">
+                        <img src="img/banner3_4.png" alt="" />
+                    </div>
+                    <div class="banner3_content">
+                        <p class="p1">
+                            Break Disc <br />
+                            deals on this
+                        </p>
+                        <div class="sub-container">
+                            <h5>
+                                Up <br />
+                                To
+                            </h5>
+                            <span class="percent">70%</span>
+                        </div>
+                        <p class="p2">Shop Now</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider_products slide">
+            <div class="container">
+                <div class="slide_product Swiper">
+                    <div class="top_slide">
+                        <h2><i class="fa-solid fa-tags"></i> Hot deals</h2>
+                    </div>
+
+                    <div
+                        class="products swiper-wrapper"
+                        id="swiper_items_sale"
+                    ></div>
+
+                    <div class="swiper-button-prev btn-swip"></div>
+                    <div class="swiper-button-next btn-swip"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="banners">
+            <div class="container">
+                <div class="banners_boxs banner_2_img">
+                    <a href="#" class="box"
+                        ><img src="img/banner_box4.jpg" alt=""
+                    /></a>
+                    <a href="#" class="box"
+                        ><img src="img/banner_box5.jpg" alt=""
+                    /></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider_products slide">
+            <div class="container">
+                <div class="slide_product Swiper">
+                    <div class="top_slide">
+                        <h2><i class="fa-solid fa-bolt"></i> Electronics</h2>
+                    </div>
+
+                    <div
+                        class="products swiper-wrapper"
+                        id="swiper_electronic"
+                    ></div>
+
+                    <div class="swiper-button-prev btn-swip"></div>
+                    <div class="swiper-button-next btn-swip"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider_products slide">
+            <div class="container">
+                <div class="slide_product Swiper">
+                    <div class="top_slide">
+                        <h2><i class="fa-solid fa-tags"></i> Appliances</h2>
+                    </div>
+
+                    <div
+                        class="products swiper-wrapper"
+                        id="swiper_appliances"
+                    ></div>
+
+                    <div class="swiper-button-prev btn-swip"></div>
+                    <div class="swiper-button-next btn-swip"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="banners">
+            <div class="container">
+                <div class="banners_boxs banner_3_img">
+                    <a href="#" class="box"
+                        ><img src="img/banner_box1.jpg" alt=""
+                    /></a>
+                    <a href="#" class="box"
+                        ><img src="img/banner_box2.jpg" alt=""
+                    /></a>
+                    <a href="#" class="box"
+                        ><img src="img/banner_box3.jpg" alt=""
+                    /></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider_products slide">
+            <div class="container">
+                <div class="slide_product Swiper">
+                    <div class="top_slide">
+                        <h2>
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                            Mobiles
+                        </h2>
+                    </div>
+
+                    <div
+                        class="products swiper-wrapper"
+                        id="swiper_mobile"
+                    ></div>
+
+                    <div class="swiper-button-prev btn-swip"></div>
+                    <div class="swiper-button-next btn-swip"></div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="container">
+                <div class="big_row">
+                    <img class="logo_footer" src="img/white_logo.png" alt="" />
+                    <p>
+                        lorem ipsum, dolor sit amet consectetur adipisicing
+                        elit. Sequi, vero?
+                    </p>
+                    <div class="icons_footer">
+                        <a href="#"><i class="fa-solid fa-phone"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <h4>Find It Fast</h4>
+                    <div class="links">
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Laptops &
+                            Computers
+                        </a>
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Smart
+                            Phones & Tablets</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> TV &
+                            Audio</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i>
+                            Appliances</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Jewelry &
+                            Watches</a
+                        >
+                    </div>
+                </div>
+
+                <div class="row">
+                    <h4>Quick links</h4>
+                    <div class="links">
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Your
+                            Account
+                        </a>
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Returns &
+                            Exchanges</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Shipping &
+                            Delivery</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Estimated
+                            Delivery Time</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Purchase
+                            Hisotry</a
+                        >
+                    </div>
+                </div>
+
+                <div class="row">
+                    <h4>Service US</h4>
+                    <div class="links">
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Support
+                            Center</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Term &
+                            Conditions</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Privacy
+                            Policy</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> Help</a
+                        >
+                        <a href="#"
+                            ><i class="fa-solid fa-caret-right"></i> FAQS</a
+                        >
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    </body>
+</html>
